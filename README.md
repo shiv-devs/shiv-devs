@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hey there! 👋 I'm Shivaraman
 
-<!--
-**shiv-devs/shiv-devs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electronics and Communication Engineering Student
 
-Here are some ideas to get you started:
+I'm an engineering student interested in exploring the intersection
+of electronics, programming, and intelligent systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 Areas of Interest
+- Machine Learning & Artificial Intelligence
+- Data Science & Data Analytics
+- Embedded Systems
+- Internet of Things (IoT)
+
+### 💻 Technologies & Tools
+- Languages: C, Python
+- Currently Exploring: Embedded C, Machine Learning, Data Science
+- Libraries: NumPy, Pandas, Matplotlib
+- Tools: VS Code, Git, GitHub, Arduino IDE
+
+### 🌱 Currently Learning
+- Machine Learning
+- Data Analysis
+- Embedded C
+- Data Structures & Algorithms
+
+### 🚀 Projects
+*Projects coming soon!*
+
+### 📫 Connect with me
+- LinkedIn: [Shivaraman](https://www.linkedin.com/in/shivaraman-s-0b21b4417/)
